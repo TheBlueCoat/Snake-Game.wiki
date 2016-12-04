@@ -1,4 +1,4 @@
-The snake game will eventually become a popular game with hundreds of players. For right now (2016), We will need to add many things to make it more exciting and competitive.
+The snake game will eventually become a popular game with hundreds of players. For right now (2016), we will need to add many things to make it more exciting and competitive.
 
 Ideas:
 
